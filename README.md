@@ -24,12 +24,12 @@ El módulo cubre el ciclo completo del desarrollo en Java: desde los fundamentos
 | :---: | :--- |
 | UD1 | Introducción a la programación. Lenguaje Java |
 | UD2 | Programación estructurada. Estructuras de control y repetición |
-
-<!--
-
 | UD3 | Funciones y procedimientos |
 | UD4 | Estructuras de datos dinámicas |
 | UD5 | Programación Orientada a Objetos (POO) |
+<!--
+
+
 | UD6 | POO Avanzada: Herencia, Interfaces y Polimorfismo |
 | UD7 | Ficheros y Excepciones |
 | UD8 | Acceso a Bases de Datos con JDBC |

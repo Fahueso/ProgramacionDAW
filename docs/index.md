@@ -26,8 +26,9 @@ El módulo tiene como objetivo que el alumnado adquiera los fundamentos del desa
 | UD2 | [Programación estructurada. Estructuras de control y repetición](unidades/ud02.md) |
 | UD3 | [Funciones y procedimientos](unidades/ud03.md) |
 | UD4 | [Estructuras de datos dinámicas](unidades/ud04.md) |
-<!--
 | UD5 | [Programación Orientada a Objetos (POO)](unidades/ud05.md) |
+
+<!--
 | UD6 | [POO Avanzada: Herencia, Interfaces y Polimorfismo](unidades/ud06.md) |
 | UD7 | [Ficheros y Excepciones](unidades/ud07.md) |
 | UD8 | [Acceso a Bases de Datos con JDBC](unidades/ud08.md) |
